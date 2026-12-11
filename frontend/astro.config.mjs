@@ -29,6 +29,9 @@ export default defineConfig({
     drafts: true,
   },
   devToolbar: { enabled: false },
+  // Astro 7 changed the default to "jsx", which drops spaces between inline
+  // elements. Keep the Astro 5/6 whitespace behavior.
+  compressHTML: true,
   site: "https://yourdomain.com",
   integrations: [sitemap(), mdx(), svelte()],
 });

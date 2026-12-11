@@ -1,5 +1,5 @@
 import { defineField, defineType } from "sanity";
-import { CaseIcon } from "@sanity/icons";
+import { CaseIcon } from "@sanity/icons/Case";
 import { mediaAssetSource } from "sanity-plugin-media";
 import { svelteComponent } from "./sections/svelteComponent";
 

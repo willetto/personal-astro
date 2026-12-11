@@ -1,5 +1,8 @@
-import { defineCollection, z } from "astro:content";
+import { defineCollection } from "astro:content";
+import { glob } from "astro/loaders";
+import { z } from "astro/zod";
 const integrations = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/integrations" }),
   schema: z.object({
     bgColor: z.string().optional(),
     email: z.string(),
@@ -18,6 +21,7 @@ const integrations = defineCollection({
   }),
 });
  const team = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/team" }),
   schema: z.object({
     name: z.string(),
     role: z.string(),
@@ -31,6 +35,7 @@ const integrations = defineCollection({
   }),
 });
 const helpcenter = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/helpcenter" }),
   schema: z.object({
     iconId: z.string().optional(), 
     page: z.string(),
@@ -49,6 +54,7 @@ const helpcenter = defineCollection({
   }),
 });
 const customers = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/customers" }),
   schema: z.object({
     customer: z.string(),
     bgColor: z.string().optional(),
@@ -65,7 +71,7 @@ const customers = defineCollection({
     })),
 results: z.array(z.string()),
     about: z.string(),
-    details: z.record(z.string()),
+    details: z.record(z.string(), z.string()),
     logo: z.object({
       url: z.string(),
       alt: z.string(),
@@ -73,6 +79,7 @@ results: z.array(z.string()),
   }),
 });
 const changelog = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/changelog" }),
   schema: z.object({
     page: z.string(),
     description: z.string(),
@@ -84,6 +91,7 @@ const changelog = defineCollection({
   }),
 });
 const infopages = defineCollection({
+  loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/infopages" }),
   schema: z.object({
     page: z.string(),
     pubDate: z.date().optional(),
