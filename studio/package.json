@@ -15,14 +15,14 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/code-input": "^7.3.18",
-    "@sanity/icons": "^3.8.0",
-    "@sanity/ui": "^3.5.5",
-    "@sanity/vision": "^5.31.2",
+    "@sanity/code-input": "^8.0.0",
+    "@sanity/icons": "^5.4.1",
+    "@sanity/ui": "^4.4.16",
+    "@sanity/vision": "^7.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "^5.31.2",
-    "sanity-plugin-media": "^4.3.6",
+    "sanity": "^7.0.0",
+    "sanity-plugin-media": "^7.0.0",
     "styled-components": "^6.7.0"
   },
   "devDependencies": {

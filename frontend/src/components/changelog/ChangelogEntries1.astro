@@ -8,7 +8,7 @@ import Link from "@/components/foundations/elements/Link.astro";
 import ChevronRight from "@/components/foundations/icons/ChevronRight.astro";
 // Content
 const { page, description, pubDate, image, url } = {
-  url: "/changelog/" + Astro.props.post.slug,
+  url: "/changelog/" + Astro.props.post.id,
   page: Astro.props.post.data.page,
   image: Astro.props.post.data.image.url,
   description: Astro.props.post.data.description,

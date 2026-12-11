@@ -7,7 +7,7 @@ import Text from "@/components/foundations/elements/Text.astro";
 import ChevronRight from "@/components/foundations/icons/ChevronRight.astro";
 // Content
 const { customer, logo, url, ctaTitle, testimonial, bgColor } = {
-  url: "/customers/" + Astro.props.post.slug,
+  url: "/customers/" + Astro.props.post.id,
   logo: Astro.props.post.data.logo.url,
   customer: Astro.props.post.data.customer,
   ctaTitle: Astro.props.post.data.ctaTitle,

@@ -4,7 +4,7 @@ import { Image } from "astro:assets";
 // Fundations
 import Text from "@/components/foundations/elements/Text.astro";
 const { name, role, avatar, url } = {
-  url: "/team/" + Astro.props.post.slug,
+  url: "/team/" + Astro.props.post.id,
   role: Astro.props.post.data.role,
   avatar: Astro.props.post.data.avatar.url,
   name: Astro.props.post.data.name,

@@ -12,7 +12,7 @@ import ChevronRight from "@/components/foundations/icons/ChevronRight.astro";
 
 // Content
 const { page, description, url, iconId } = {
-  url: "/helpcenter/" + Astro.props.post.slug,
+  url: "/helpcenter/" + Astro.props.post.id,
   page: Astro.props.post.data.page,
   description: Astro.props.post.data.description,
   iconId: Astro.props.post.data.iconId || "info-circle", // Default icon if not provided

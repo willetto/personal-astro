@@ -4,7 +4,7 @@ const posts = await Promise.all(
   (await getCollection("helpcenter")).map(async (post) => ({
     page: post.data.page,
     description: post.data.description,
-    slug: post.slug,
+    slug: post.id,
     content: post.body,
   }))
 );
